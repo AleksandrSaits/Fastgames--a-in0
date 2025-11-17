@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алмазные мины</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>АЛМАЗНЫЕ МИНЫ</h1>
+            <p class="subtitle">Найдите алмазы, избегая мин. При множителе ×3 алмазы превращаются в изумруды!</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-label">БАЛАНС</div>
+                <div class="stat-value" id="balance">1000 ₽</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">СТАВКА</div>
+                <div class="stat-value" id="bet">50 ₽</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">МНОЖИТЕЛЬ</div>
+                <div class="stat-value multiplier" id="multiplier">×1.0</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">ВЫИГРЫШ</div>
+                <div class="stat-value" id="win-amount">0 ₽</div>
+            </div>
+        </div>
+
+        <div class="game-board" id="game-board">
+            <!-- Карточки будут сгенерированы через JavaScript -->
+        </div>
+
+        <div class="controls">
+            <button id="start-btn">НАЧАТЬ ИГРУ</button>
+            <button id="cashout-btn">ЗАБРАТЬ ВЫИГРЫШ</button>
+        </div>
+
+        <div class="message" id="message">
+            Нажмите "НАЧАТЬ ИГРУ", чтобы начать!
+        </div>
+
+        <div class="instructions">
+            <h2>Правила игры:</h2>
+            <ul>
+                <li>Нажмите "НАЧАТЬ ИГРУ", чтобы сделать ставку 50 ₽</li>
+                <li>Открывайте карточки, чтобы найти алмазы 💎</li>
+                <li>Каждый алмаз увеличивает множитель на ×0.5</li>
+                <li>При достижении множителя ×3 алмазы превращаются в изумруды 💚</li>
+                <li>Нажмите "ЗАБРАТЬ ВЫИГРЫШ", чтобы забрать деньги</li>
+                <li>Если вы откроете мину 💣, вы теряете ставку</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
